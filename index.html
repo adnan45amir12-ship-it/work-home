@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1a">
+<title>AI Build Lab360 | Professional Websites in Pakistan – PKR 15,000</title>
+<meta name="description" content="Modern, responsive and fully functional websites for businesses, professionals and brands in Karachi, Pakistan — starting at only PKR 15,000.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* ==========================================================
+   1. DESIGN TOKENS — Premium Dark Business Theme
+   Deep Navy base · Blue→Violet glow · Emerald · Amber · Cyan
+   ========================================================== */
+:root{
+  color-scheme:dark;
+
+  --bg:#080d1a;            /* page background */
+  --bg-2:#0b1324;          /* alternate sections */
+  --bg-3:#0a1020;          /* dark feature sections */
+  --surface:#101a30;       /* cards */
+  --surface-2:#152240;     /* elevated / hover */
+  --input-bg:#0d1526;
+
+  --ink:#eef2fb;           /* headings */
+  --ink-2:#c6d0e4;         /* strong body */
+  --muted:#93a1bd;         /* secondary text */
+  --line:rgba(148,175,255,.13);
+
+  --primary:#3b82f6;
+  --primary-dark:#2563eb;
+  --primary-glow:rgba(59,130,246,.35);
+  --violet:#8b5cf6;
+  --cyan:#22d3ee;
+  --emerald:#34d399;
+  --amber:#fbbf24;
+  --rose:#fb7185;
+
+  --blue-t:#7cb0ff; --violet-t:#b79bff; --cyan-t:#67e3f9;
+  --emerald-t:#6ee7b7; --amber-t:#fcd34d; --rose-t:#fda4af;
+
+  --wa:#25d366; --wa-dark:#1da851;
+  --grad:linear-gradient(135deg,var(--primary),var(--violet));
+  --grad-text:linear-gradient(92deg,#60a5fa,var(--cyan) 55%,#a78bfa);
+
+  --navy-line:rgba(255,255,255,.10);
+  --navy-muted:#9db0cc;
+
+  --font-head:'Plus Jakarta Sans',system-ui,sans-serif;
+  --font-body:'Inter',system-ui,sans-serif;
+
+  --r-sm:10px; --r-md:14px; --r-lg:20px;
+  --sh-sm:0 1px 2px rgba(0,0,0,.4);
+  --sh-md:0 14px 34px -14px rgba(0,0,0,.55);
+  --sh-lg:0 30px 70px -25px rgba(0,0,0,.65);
+  --glow:0 18px 44px -18px var(--primary-glow);
+  --header-h:72px;
+}
+
+/* ============ 2. BASE ============ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--bg);color:var(--ink-2);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--font-head);line-height:1.2;color:var(--ink)}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer}
+::selection{background:var(--primary);color:#fff}
+:focus-visible{outline:3px solid rgba(96,165,250,.5);outline-offset:2px;border-radius:6px}
+section{scroll-margin-top:calc(var(--header-h) + 12px)}
+
+.container{max-width:1180px;margin:0 auto;padding:0 24px}
+.section{padding:96px 0}
+.section-alt{background:var(--bg-2)}
+.section-dark{background:var(--bg-3);border-block:1px solid var(--line);position:relative;overflow:hidden}
+
+.section-head{max-width:660px;margin:0 auto 56px;text-align:center;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-t);background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.28);padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.section-head h2{font-size:clamp(1.8rem,3.4vw,2.5rem);font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.gt{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+
+/* ============ 3. BUTTONS ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;font-size:.95rem;padding:13px 24px;border-radius:12px;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,border-color .18s,filter .18s;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn .icon{width:18px;height:18px}
+.btn-primary{background:var(--grad);color:#fff;box-shadow:0 8px 22px -6px rgba(99,102,241,.55)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px -8px rgba(99,102,241,.65);filter:brightness(1.06)}
+.btn-ghost{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.16);color:var(--ink)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.btn-outline{background:transparent;border-color:var(--line);color:var(--ink-2)}
+.btn-outline:hover{border-color:var(--primary);color:var(--blue-t);background:rgba(59,130,246,.1);transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 22px -6px rgba(37,211,102,.45)}
+.btn-wa:hover{background:var(--wa-dark);transform:translateY(-2px)}
+.btn-block{width:100%}
+.btn-sm{padding:9px 18px;font-size:.88rem;border-radius:10px}
+
+/* ============ 4. ICONS + DARK COLOR TILES ============ */
+.icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.icon-sm{width:16px;height:16px}
+.icon-lg{width:26px;height:26px}
+.icon-tile{width:46px;height:46px;border-radius:12px;background:rgba(59,130,246,.14);color:var(--blue-t);display:grid;place-items:center;flex-shrink:0}
+.tile-blue{background:rgba(59,130,246,.15);color:var(--blue-t)}
+.tile-violet{background:rgba(139,92,246,.16);color:var(--violet-t)}
+.tile-cyan{background:rgba(34,211,238,.13);color:var(--cyan-t)}
+.tile-emerald{background:rgba(52,211,153,.13);color:var(--emerald-t)}
+.tile-amber{background:rgba(251,191,36,.13);color:var(--amber-t)}
+.tile-rose{background:rgba(251,113,133,.13);color:var(--rose-t)}
+
+/* ============ 5. PROGRESS / HEADER ============ */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--primary),var(--violet),var(--cyan));z-index:120}
+.header{position:fixed;top:0;left:0;right:0;z-index:100;height:var(--header-h);background:rgba(8,13,26,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:box-shadow .25s,border-color .25s,background .25s}
+.header.scrolled{border-color:var(--line);background:rgba(8,13,26,.92);box-shadow:0 10px 30px -15px rgba(0,0,0,.6)}
+.nav{height:var(--header-h);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--font-head);font-weight:800;font-size:1.12rem;letter-spacing:-.01em;color:var(--ink)}
+.logo-mark{position:relative;width:40px;height:40px;border-radius:12px;overflow:hidden;background:var(--grad);flex-shrink:0}
+.logo-mark img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1}
+.logo-fallback{position:absolute;inset:0;display:none;place-items:center;color:#fff;font-size:.85rem;font-weight:800}
+.logo > span:last-child{color:var(--blue-t)}
+.nav-menu{display:flex;align-items:center;gap:2px}
+.nav-menu a{padding:8px 13px;border-radius:10px;font-size:.92rem;font-weight:500;color:var(--muted);transition:color .15s,background .15s}
+.nav-menu a:hover{color:var(--ink);background:rgba(255,255,255,.06)}
+.nav-menu a.active{color:var(--blue-t);background:rgba(59,130,246,.14)}
+.nav-cta{margin-left:10px;color:#fff !important;background:var(--grad)}
+.nav-cta:hover{background:var(--grad);filter:brightness(1.08)}
+.nav-toggle{display:none;background:none;border:none;padding:8px}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--ink);margin:5px 0;border-radius:2px;transition:transform .3s,opacity .3s}
+body.menu-open .nav-toggle span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+body.menu-open .nav-toggle span:nth-child(2){opacity:0}
+body.menu-open .nav-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ============ 6. HERO ============ */
+.hero{position:relative;background:
+  radial-gradient(1100px 540px at 85% -10%,rgba(59,130,246,.28),transparent 60%),
+  radial-gradient(760px 420px at 0% 110%,rgba(139,92,246,.2),transparent 60%),
+  var(--bg);
+  padding:calc(var(--header-h) + 72px) 0 96px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(148,175,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(148,175,255,.06) 1px,transparent 1px);background-size:46px 46px;mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 75%)}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;animation:drift 12s ease-in-out infinite alternate;pointer-events:none}
+.orb-1{width:420px;height:420px;background:#2563eb;top:-140px;right:-80px}
+.orb-2{width:340px;height:340px;background:#7c3aed;bottom:-120px;left:-100px;animation-delay:-6s}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(46px,-34px) scale(1.12)}}
+
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(59,130,246,.14);border:1px solid rgba(96,165,250,.35);color:var(--blue-t);font-size:.8rem;font-weight:600;padding:7px 16px;border-radius:999px;margin-bottom:24px}
+.hero h1{color:#fff;font-size:clamp(2.2rem,4.6vw,3.4rem);font-weight:800;letter-spacing:-.03em;margin-bottom:18px}
+.hero h1 .grad{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-rotator{font-size:1.05rem;color:var(--muted);margin-bottom:14px}
+.hero-rotator b{color:var(--cyan-t);font-weight:700;display:inline-block;transition:opacity .25s,transform .25s}
+.hero-rotator b.swap{opacity:0;transform:translateY(10px)}
+.hero-sub{color:var(--muted);font-size:1.06rem;max-width:520px;margin-bottom:32px}
+.hero-sub strong{color:#fff}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:44px}
+.hero-stats{display:flex;border-top:1px solid var(--navy-line);padding-top:28px}
+.stat{padding:0 28px;border-left:1px solid var(--navy-line)}
+.stat:first-child{padding-left:0;border-left:none}
+.stat b{display:block;font-family:var(--font-head);font-size:1.35rem;font-weight:800;color:#fff}
+.stat span{font-size:.83rem;color:var(--muted)}
+
+.hero-visual{position:relative}
+.browser{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-lg),var(--glow);animation:floaty 7s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.browser-bar{display:flex;gap:7px;align-items:center;padding:14px 18px;background:rgba(255,255,255,.04);border-bottom:1px solid var(--line)}
+.browser-bar i{width:11px;height:11px;border-radius:50%}
+.browser-bar i:nth-child(1){background:#ff5f57}.browser-bar i:nth-child(2){background:#febc2e}.browser-bar i:nth-child(3){background:#28c840}
+.browser-bar em{margin-left:10px;font-style:normal;font-size:.75rem;color:var(--muted);background:rgba(255,255,255,.06);border-radius:6px;padding:3px 12px;flex:1;max-width:260px;overflow:hidden;white-space:nowrap}
+.browser img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top}
+.float-chip{position:absolute;background:var(--surface-2);border:1px solid var(--line);border-radius:14px;box-shadow:var(--sh-md);padding:12px 18px;display:flex;align-items:center;gap:12px;color:var(--ink);animation:floaty 6s ease-in-out infinite}
+.float-chip b{display:block;font-family:var(--font-head);font-size:1rem;font-weight:800;line-height:1.2}
+.float-chip span{font-size:.75rem;color:var(--muted)}
+.chip-price{top:-18px;right:26px}
+.chip-rating{bottom:-18px;left:26px;animation-delay:-3s}
+.chip-rating .stars-mini{color:var(--amber);display:flex;gap:2px}
+
+/* ============ 7. MARQUEE ============ */
+.marquee{overflow:hidden;background:var(--bg-3);border-block:1px solid var(--line);padding:16px 0}
+.marquee-track{display:flex;gap:56px;width:max-content;animation:scrollx 30s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:.9rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.marquee-track span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+
+/* ============ 8. CARDS / GRIDS ============ */
+.grid{display:grid;gap:22px}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:28px;transition:transform .22s,box-shadow .22s,border-color .22s,background .22s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--sh-md),var(--glow);border-color:rgba(96,165,250,.4);background:var(--surface-2)}
+.card h3{font-size:1.08rem;font-weight:700;margin-bottom:8px;color:var(--ink)}
+.card p{color:var(--muted);font-size:.93rem}
+.card .icon-tile{margin-bottom:18px}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:56px}
+.about-copy h2{font-size:clamp(1.7rem,3vw,2.3rem);font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
+.about-copy p{color:var(--muted);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips li{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.85rem;font-weight:500;color:var(--ink-2);transition:border-color .15s,transform .15s,background .15s}
+.chips li:hover{border-color:rgba(96,165,250,.5);background:var(--surface-2);transform:translateY(-2px)}
+.chips li .icon{width:14px;height:14px;color:var(--emerald-t);stroke-width:3}
+.about-visual{position:relative;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh-md),var(--glow);background:linear-gradient(135deg,rgba(59,130,246,.18),rgba(139,92,246,.18))}
+.about-visual img{width:100%;aspect-ratio:1/1;object-fit:cover}
+
+/* Why choose */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;position:relative;z-index:1}
+.why-card{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:var(--r-md);padding:24px;transition:background .2s,border-color .2s,transform .2s,box-shadow .2s}
+.why-card:hover{background:rgba(59,130,246,.08);border-color:rgba(96,165,250,.4);transform:translateY(-3px);box-shadow:var(--glow)}
+.why-card .icon-tile{width:42px;height:42px;margin-bottom:16px}
+.why-card h3{font-size:.98rem;margin-bottom:6px}
+.why-card p{font-size:.85rem;color:var(--muted)}
+
+/* ============ 9. PRICING ============ */
+.price-card{max-width:760px;margin:0 auto;background:var(--surface);border:1px solid rgba(96,165,250,.45);border-radius:var(--r-lg);box-shadow:var(--sh-lg),0 20px 60px -20px var(--primary-glow);overflow:hidden;position:relative}
+.price-flag{position:absolute;top:22px;right:22px;background:var(--grad);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 14px;border-radius:999px}
+.price-head{padding:48px 40px 32px;text-align:center;border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(59,130,246,.12),transparent)}
+.price-head h3{font-size:1.4rem;font-weight:800}
+.price-head .tag{color:var(--muted);font-size:.95rem;margin-top:6px}
+.price-amount{font-family:var(--font-head);font-size:clamp(2.4rem,5vw,3.2rem);font-weight:800;background:var(--grad-text);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin:18px 0 6px;letter-spacing:-.03em}
+.price-note{font-size:.88rem;color:var(--muted)}
+.price-body{padding:36px 40px 40px}
+.price-features{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin-bottom:30px}
+.price-features li{display:flex;gap:10px;align-items:flex-start;font-size:.93rem;color:var(--ink-2)}
+.price-features .icon{width:18px;height:18px;color:var(--emerald-t);stroke-width:2.5;margin-top:2px}
+.price-split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:28px}
+.split-box{background:var(--input-bg);border:1px solid var(--line);border-radius:var(--r-sm);padding:16px;text-align:center}
+.split-box span{display:block;font-size:.78rem;color:var(--muted);margin-bottom:4px}
+.split-box b{font-family:var(--font-head);font-size:1.15rem;font-weight:800;color:var(--blue-t)}
+
+/* ============ 10. GALLERY / VIDEO / RATING ============ */
+.gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+.shot{position:relative;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh-md)}
+.shot img{width:100%;height:100%;object-fit:cover;min-height:440px;transition:transform .6s ease}
+.shot:hover img{transform:scale(1.04)}
+.shot-overlay{position:absolute;inset:auto 0 0 0;padding:30px 24px 22px;background:linear-gradient(180deg,transparent,rgba(4,8,18,.95))}
+.shot-overlay .k{font-size:.72rem;font-weight:700;letter-spacing:.14em;color:var(--cyan-t);text-transform:uppercase}
+.shot-overlay b{display:block;color:#fff;font-family:var(--font-head);font-size:1.15rem;font-weight:700;margin-top:4px}
+.promo-card{background:var(--grad);border-radius:var(--r-lg);padding:44px 40px;display:flex;flex-direction:column;justify-content:center;gap:14px;color:#fff;position:relative;overflow:hidden;box-shadow:0 20px 50px -18px rgba(99,102,241,.6)}
+.promo-card::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.25),transparent 70%);right:-110px;top:-110px}
+.promo-card .k{font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.promo-card h3{color:#fff;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;letter-spacing:-.02em}
+.promo-card p{color:rgba(255,255,255,.85);font-size:.95rem}
+.promo-card .btn{align-self:flex-start;background:#fff;color:#3730a3}
+.promo-card .btn:hover{transform:translateY(-2px)}
+
+.video-grid{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center;position:relative;z-index:1}
+.video-copy h2{color:#fff;font-size:clamp(1.7rem,3vw,2.3rem);font-weight:800;margin-bottom:14px}
+.video-copy p{color:var(--muted);margin-bottom:24px;max-width:480px}
+.video-copy .live-dot{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;color:var(--emerald-t);letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+.live-dot i{width:8px;height:8px;border-radius:50%;background:var(--emerald);animation:pulse 1.6s ease infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(52,211,153,.5)}50%{box-shadow:0 0 0 8px rgba(52,211,153,0)}}
+.reel-frame{width:300px;aspect-ratio:267/476;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh-lg),var(--glow);background:var(--surface)}
+.reel-frame iframe{width:100%;height:100%;border:0;display:block}
+
+.rating-card{max-width:760px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh-md);padding:44px;display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.rating-score{text-align:center;padding-right:40px;border-right:1px solid var(--line)}
+.rating-score b{font-family:var(--font-head);font-size:3.4rem;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+.stars{position:relative;display:inline-block;font-size:22px;line-height:1;color:#2a3854;margin:8px 0 4px;letter-spacing:2px}
+.stars-fill{position:absolute;inset:0;overflow:hidden;white-space:nowrap;color:var(--amber);width:88%}
+.rating-score span{font-size:.83rem;color:var(--muted)}
+.rating-copy p{color:var(--muted);margin-bottom:20px}
+
+/* ============ 11. FORM ============ */
+.form-wrap{max-width:820px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh-md);padding:44px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+.field label{font-size:.88rem;font-weight:600;color:var(--ink)}
+.field label em{color:var(--blue-t);font-style:normal}
+.field input,.field select,.field textarea{font-family:inherit;font-size:.95rem;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--input-bg);color:var(--ink);transition:border-color .15s,box-shadow .15s,background .15s}
+.field input::placeholder,.field textarea::placeholder{color:#5d6c8c}
+.field textarea{resize:vertical;min-height:110px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--primary);background:#0f1a30;box-shadow:0 0 0 4px rgba(59,130,246,.18)}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.check{display:flex;align-items:center;gap:10px;background:var(--input-bg);border:1px solid var(--line);border-radius:var(--r-sm);padding:11px 14px;font-size:.9rem;cursor:pointer;color:var(--ink-2);transition:border-color .15s,background .15s}
+.check:hover{border-color:rgba(96,165,250,.5);background:#0f1a30}
+.check input{accent-color:var(--primary);width:16px;height:16px;cursor:pointer}
+.form-status{display:none;margin-top:18px;background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.35);color:var(--emerald-t);border-radius:var(--r-sm);padding:13px 16px;font-size:.92rem;font-weight:600;align-items:center;gap:10px}
+.form-status.show{display:flex}
+.form-actions{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+.form-actions .btn{flex:1;min-width:220px}
+
+/* ============ 12. PAYMENT ============ */
+.pay-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:start}
+.pay-table-wrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;box-shadow:var(--sh-sm)}
+.pay-table-wrap h3{padding:20px 26px 8px;border-bottom:1px solid var(--line);font-size:1.05rem;padding-bottom:16px}
+.pay-table-wrap .sub{padding:0 26px 14px;font-size:.88rem;color:var(--muted)}
+.pay-table{width:100%;border-collapse:collapse}
+.pay-table td{padding:15px 26px;font-size:.95rem;color:var(--ink-2);border-bottom:1px solid var(--line)}
+.pay-table td:last-child{text-align:right;font-weight:600}
+.pay-table tr:last-child td{border-bottom:none;background:rgba(59,130,246,.12);font-weight:700;color:var(--blue-t)}
+.pay-side{display:flex;flex-direction:column;gap:18px}
+.wallet-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.wallet{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:20px;text-align:center;transition:transform .2s,box-shadow .2s,border-color .2s}
+.wallet:hover{transform:translateY(-3px);box-shadow:var(--sh-md),var(--glow);border-color:rgba(96,165,250,.4)}
+.wallet b{display:block;font-family:var(--font-head);margin-top:10px;color:var(--ink)}
+.wallet span{font-size:.78rem;color:var(--muted)}
+.wallet .icon-tile{margin:0 auto}
+.note{background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.3);color:var(--amber-t);border-radius:var(--r-sm);padding:14px 18px;font-size:.88rem;line-height:1.55}
+.pay-cta{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:26px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.pay-cta .icon-tile{background:rgba(37,211,102,.15);color:var(--wa)}
+.pay-cta b{color:var(--ink);font-family:var(--font-head);font-size:1.1rem;display:block}
+.pay-cta span{color:var(--muted);font-size:.85rem}
+.pay-cta .btn{margin-left:auto}
+
+/* ============ 13. CONTACT / FOOTER ============ */
+.contact-card{text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
+.contact-card .icon-tile{margin-bottom:12px}
+.contact-card b{font-family:var(--font-head);font-size:1rem;color:var(--ink)}
+.contact-card p{font-size:.9rem;color:var(--muted);margin-bottom:14px;word-break:break-word}
+.contact-card .btn{margin-top:auto}
+
+.footer{background:#060a14;border-top:1px solid var(--line);color:var(--muted);padding:72px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:44px;padding-bottom:52px}
+.footer h4{color:var(--ink);font-size:.95rem;margin-bottom:18px}
+.footer ul{display:flex;flex-direction:column;gap:11px}
+.footer ul a{font-size:.9rem;transition:color .15s}
+.footer ul a:hover{color:#fff}
+.footer-brand p{font-size:.9rem;margin:16px 0 0}
+.footer .logo{color:#fff}
+.footer-bottom{border-top:1px solid var(--line);padding:22px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.85rem}
+.footer-bottom b{color:#fff}
+
+/* Floating buttons */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:90;width:56px;height:56px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -6px rgba(37,211,102,.55);transition:transform .2s,background .2s;animation:waPulse 2.4s ease infinite}
+.wa-float:hover{transform:scale(1.08);background:var(--wa-dark)}
+.wa-float .icon{width:26px;height:26px;fill:currentColor;stroke:none}
+@keyframes waPulse{0%,100%{box-shadow:0 12px 30px -6px rgba(37,211,102,.55),0 0 0 0 rgba(37,211,102,.45)}50%{box-shadow:0 12px 30px -6px rgba(37,211,102,.55),0 0 0 14px rgba(37,211,102,0)}}
+.to-top{position:fixed;right:26px;bottom:92px;z-index:90;width:46px;height:46px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);color:var(--blue-t);display:grid;place-items:center;box-shadow:var(--sh-md);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .25s,background .15s}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{background:rgba(59,130,246,.18)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal,.orb,.browser,.float-chip,.marquee-track,.wa-float{animation:none !important;transition:none !important;opacity:1;transform:none}
+}
+
+/* ============ 14. RESPONSIVE ============ */
+@media (max-width:1024px){
+  .nav-toggle{display:block}
+  .nav-menu{position:fixed;top:var(--header-h);left:0;right:0;background:var(--bg-2);flex-direction:column;align-items:stretch;padding:16px 24px 24px;gap:4px;border-bottom:1px solid var(--line);box-shadow:var(--sh-md);opacity:0;transform:translateY(-10px);pointer-events:none;transition:opacity .25s,transform .25s}
+  .nav-menu a{padding:12px 14px}
+  body.menu-open .nav-menu{opacity:1;transform:none;pointer-events:auto}
+  .nav-cta{margin:10px 0 0;text-align:center}
+  .hero-grid{grid-template-columns:1fr;gap:72px}
+  .hero-visual{max-width:560px;margin:0 auto}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:repeat(3,1fr)}
+  .about-grid{grid-template-columns:1fr;gap:40px}
+  .video-grid{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .video-copy p{margin-inline:auto}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .section{padding:72px 0}
+  .grid-3,.grid-2{grid-template-columns:1fr 1fr}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery-grid{grid-template-columns:1fr}
+  .shot img{min-height:340px}
+  .pay-grid{grid-template-columns:1fr}
+  .rating-card{grid-template-columns:1fr;text-align:center;gap:24px;padding:34px 26px}
+  .rating-score{border-right:none;border-bottom:1px solid var(--line);padding:0 0 24px}
+  .rating-copy .btn{width:100%}
+  .form-wrap{padding:30px 22px}
+  .form-grid{grid-template-columns:1fr}
+  .price-head,.price-body{padding-left:24px;padding-right:24px}
+}
+@media (max-width:560px){
+  .grid-2,.grid-3,.grid-4,.why-grid,.checks,.price-features,.price-split,.wallet-row{grid-template-columns:1fr}
+  .hero{padding-bottom:72px}
+  .hero-stats{flex-direction:column;gap:16px}
+  .stat{border-left:none;padding:0}
+  .chip-price{right:12px}.chip-rating{left:12px}
+  .reel-frame{width:min(300px,86vw)}
+  .footer-grid{grid-template-columns:1fr}
+  .pay-cta .btn{margin-left:0;width:100%}
+  .form-actions .btn{min-width:100%}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG ICON LIBRARY -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+  <symbol id="i-phone-device" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.5l2.1 6.1 6.4 1.4-6.4 1.9L12 18l-2.1-6.1-6.4-1.9 6.4-1.4z"/><path d="M19 15l.9 2.6 2.6.9-2.6.9L19 22l-.9-2.6-2.6-.9 2.6-.9z"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+  <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-user-check" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><polyline points="16 11 18 13 22 9"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></symbol>
+</svg>
+
+<div class="progress" id="progress"></div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container nav">
+    <a href="#home" class="logo" aria-label="AI Build Lab360 — Home">
+      <span class="logo-mark">
+        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t39.30808-1/725271047_122093580465372913_9093205234959985172_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s200x200&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=-s_adzVoS44Q7kNvwGADPRg&_nc_oc=AdpfI9gUyoYf1Ywc0QH9pQ4US9TiUXwU-G4j91hX-Bj4e2Z_7c4ULrp0IVmT-FXZp2A&_nc_zt=24&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=QTuqyta4Z08wKLxsvMfSsg&_nc_ss=7b2a8&oh=00_AQEUNV0plHui8_hLku-p0TU8q6wIQO4mOLOAR9z5RCPmIg&oe=6A7FF010" alt="AI Build Lab360 logo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+        <span class="logo-fallback">AI</span>
+      </span>
+      AI Build Lab&nbsp;<span>360</span>
+    </a>
+    <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#video">Video</a>
+      <a href="#contact">Contact</a>
+      <a href="#order" class="btn btn-sm nav-cta">Order Now</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="orb orb-1"></div><div class="orb orb-2"></div>
+  <div class="container hero-grid">
+    <div>
+      <span class="hero-badge"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-spark"/></svg> AI-Powered Website Development</span>
+      <h1>Professional Websites.<br><span class="grad">Smart Features.</span><br>Affordable Pricing.</h1>
+      <p class="hero-rotator">We build for <b id="rotator">Businesses</b></p>
+      <p class="hero-sub">Modern, responsive and fully functional websites for businesses, professionals and brands — starting at only <strong>PKR 15,000</strong>. Built with HTML5, CSS3, JavaScript and AI-driven features.</p>
+      <div class="hero-actions">
+        <a href="#order" class="btn btn-primary">Order Your Website <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a href="https://wa.me/923194879958" target="_blank" rel="noopener" class="btn btn-wa"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Chat on WhatsApp</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b><span class="count" data-target="15000" data-prefix="PKR ">PKR 15,000</span></b><span>Starting From</span></div>
+        <div class="stat"><b>50% / 50%</b><span>Flexible Payment</span></div>
+        <div class="stat"><b><span class="count" data-target="4.4" data-decimals="1" data-suffix=" / 5">4.4 / 5</span> ★</b><span>Client Rating</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="browser">
+        <div class="browser-bar"><i></i><i></i><i></i><em>aibuildlab360.com</em></div>
+        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t39.30808-6/742295103_122106775581372913_1277287206469256944_n.jpg?stp=dst-jpg_tt6&cstp=mx1024x1536&ctp=s1024x1536&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gzqYBfk_4KgQ7kNvwHrlKMA&_nc_oc=AdqdmQsl7xRvNVXUOGjg3V3GZfIX0cyLUUgPN4o3GWJ3QcbuxwaJhAntlT74B9uJejg&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=s9cqu1oX00YmDf2bsgVAvw&_nc_ss=7b2a8&oh=00_AQFbmNi8Z5JuXTniZS74TkI3JPgYD9XMqIbxF5gQUIRhpw&oe=6A7FF081" alt="AI Build Lab360 website showcase" loading="eager" onerror="this.style.display='none'">
+      </div>
+      <div class="float-chip chip-price">
+        <span class="icon-tile tile-emerald" style="width:40px;height:40px"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg></span>
+        <div><b>PKR 15,000</b><span>Starting price</span></div>
+      </div>
+      <div class="float-chip chip-rating">
+        <div>
+          <b>4.4 / 5</b>
+          <span class="stars-mini" aria-label="Rated 4.4 out of 5">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Business Websites</span><span>Landing Pages</span><span>E-commerce</span><span>Portfolios</span><span>WhatsApp Ordering</span><span>AI / TTS Features</span><span>SEO Setup</span><span>Free Netlify Hosting</span>
+    <span>Business Websites</span><span>Landing Pages</span><span>E-commerce</span><span>Portfolios</span><span>WhatsApp Ordering</span><span>AI / TTS Features</span><span>SEO Setup</span><span>Free Netlify Hosting</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section section-alt" id="about">
+  <div class="container">
+    <div class="about-grid reveal">
+      <div class="about-copy">
+        <span class="eyebrow">About Us</span>
+        <h2>About <span class="gt">AI Build Lab360</span></h2>
+        <p>We are a professional website development studio based in Karachi, Pakistan. We build modern, fast, and visually stunning websites for businesses, doctors, restaurants, shops, startups, freelancers, personal brands and e-commerce stores.</p>
+        <p>Our websites are hand-crafted using HTML5, CSS3 and JavaScript with responsive design, WhatsApp ordering, email integration, social media features and AI/TTS browser experiences. No complicated setup — you simply communicate via WhatsApp, Email or Facebook and we take care of the rest.</p>
+        <ul class="chips">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Professional websites</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Responsive design</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Landing pages</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Portfolio websites</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>E-commerce sites</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>WhatsApp ordering</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>AI / TTS features</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Maintenance</li>
+        </ul>
+      </div>
+      <div class="about-visual">
+        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t39.30808-1/725271047_122093580465372913_9093205234959985172_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s200x200&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=-s_adzVoS44Q7kNvwGADPRg&_nc_oc=AdpfI9gUyoYf1Ywc0QH9pQ4US9TiUXwU-G4j91hX-Bj4e2Z_7c4ULrp0IVmT-FXZp2A&_nc_zt=24&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=QTuqyta4Z08wKLxsvMfSsg&_nc_ss=7b2a8&oh=00_AQEUNV0plHui8_hLku-p0TU8q6wIQO4mOLOAR9z5RCPmIg&oe=6A7FF010" alt="AI Build Lab360 brand logo" loading="lazy" onerror="this.style.display='none'">
+      </div>
+    </div>
+    <div class="grid grid-4 reveal">
+      <article class="card"><span class="icon-tile tile-blue"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span><h3>Modern Code</h3><p>Built with HTML5, CSS3 and clean JavaScript — fast and lightweight.</p></article>
+      <article class="card"><span class="icon-tile tile-cyan"><svg class="icon" aria-hidden="true"><use href="#i-phone-device"/></svg></span><h3>Mobile Responsive</h3><p>Perfectly adapts to phones, tablets, laptops and large desktops.</p></article>
+      <article class="card"><span class="icon-tile tile-emerald"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></span><h3>WhatsApp Ordering</h3><p>Customers contact you directly on WhatsApp — simple and direct.</p></article>
+      <article class="card"><span class="icon-tile tile-violet"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><h3>AI / TTS Experience</h3><p>Browser-based text-to-speech and AI-style interactions.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What We Do</span>
+      <h2>Our <span class="gt">Services</span></h2>
+      <p>We offer a full range of professional website development services to grow your business online.</p>
+    </div>
+    <div class="grid grid-4 reveal">
+      <article class="card"><span class="icon-tile tile-blue"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span><h3>Website Development</h3><p>Modern, fast and clean websites built with HTML5, CSS3 and JavaScript using best practices.</p></article>
+      <article class="card"><span class="icon-tile tile-violet"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg></span><h3>Business Website</h3><p>Professional online presence for companies, shops, clinics, restaurants and service providers.</p></article>
+      <article class="card"><span class="icon-tile tile-cyan"><svg class="icon" aria-hidden="true"><use href="#i-layout"/></svg></span><h3>Landing Page</h3><p>High-converting single-page websites designed for products, services, campaigns and lead capture.</p></article>
+      <article class="card"><span class="icon-tile tile-emerald"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></span><h3>WhatsApp Order Website</h3><p>Customers can directly contact and order through WhatsApp — no complicated API system required.</p></article>
+      <article class="card"><span class="icon-tile tile-rose"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></span><h3>Portfolio Website</h3><p>Showcase your work beautifully with a clean, modern portfolio that impresses clients and recruiters.</p></article>
+      <article class="card"><span class="icon-tile tile-amber"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg></span><h3>E-commerce Website</h3><p>Modern online-store style websites with product displays and customer ordering/contact features.</p></article>
+      <article class="card"><span class="icon-tile tile-blue"><svg class="icon" aria-hidden="true"><use href="#i-wrench"/></svg></span><h3>Website Maintenance</h3><p>Regular updates, improvements and ongoing maintenance to keep your website running smoothly.</p></article>
+      <article class="card"><span class="icon-tile tile-violet"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><h3>AI / TTS Features</h3><p>Browser-based AI-style interactions and text-to-speech experiences for an engaging user journey.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section section-dark" id="why">
+  <div class="orb orb-1"></div><div class="orb orb-2"></div>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why Choose Us</span>
+      <h2>Everything You Need to <span class="gt">Succeed Online</span></h2>
+      <p>Everything you need for a professional online presence, without the premium price tag.</p>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-card"><span class="icon-tile tile-blue"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg></span><h3>Affordable Professional Website</h3><p>Premium quality at a transparent, budget-friendly price.</p></div>
+      <div class="why-card"><span class="icon-tile tile-cyan"><svg class="icon" aria-hidden="true"><use href="#i-phone-device"/></svg></span><h3>Mobile Friendly</h3><p>Flawless display on phones, tablets, laptops and desktops.</p></div>
+      <div class="why-card"><span class="icon-tile tile-emerald"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></span><h3>WhatsApp Integration</h3><p>Customers can order or contact you instantly on WhatsApp.</p></div>
+      <div class="why-card"><span class="icon-tile tile-amber"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><h3>Email Integration</h3><p>Professional email contact directly from the website.</p></div>
+      <div class="why-card"><span class="icon-tile tile-violet"><svg class="icon" aria-hidden="true"><use href="#i-monitor"/></svg></span><h3>Modern UI / UX</h3><p>Clean, elegant and visually impressive interface design.</p></div>
+      <div class="why-card"><span class="icon-tile tile-blue"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span><h3>SEO Optimized</h3><p>Clean semantic HTML and best practices to help search visibility.</p></div>
+      <div class="why-card"><span class="icon-tile tile-amber"><svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg></span><h3>Fast &amp; Lightweight</h3><p>Optimized code for quick load times and smooth performance.</p></div>
+      <div class="why-card"><span class="icon-tile tile-emerald"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><h3>Easy Communication</h3><p>Direct ordering through WhatsApp, Email or Facebook.</p></div>
+      <div class="why-card"><span class="icon-tile tile-rose"><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg></span><h3>Social Media Integration</h3><p>Connect your Facebook and social profiles directly.</p></div>
+      <div class="why-card"><span class="icon-tile tile-cyan"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg></span><h3>Free Netlify Hosting</h3><p>Free hosting and deployment on Netlify included.</p></div>
+      <div class="why-card"><span class="icon-tile tile-violet"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><h3>AI / TTS Experience</h3><p>Modern text-to-speech and AI-style browser features.</p></div>
+      <div class="why-card"><span class="icon-tile tile-blue"><svg class="icon" aria-hidden="true"><use href="#i-user-check"/></svg></span><h3>Direct Customer Ordering</h3><p>Your customers reach you directly — no middlemen.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section section-alt" id="pricing">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Pricing</span>
+      <h2>Transparent <span class="gt">Pricing</span></h2>
+      <p>One simple, all-inclusive package. No hidden fees. No surprises.</p>
+    </div>
+    <div class="price-card reveal">
+      <span class="price-flag">★ Most Popular</span>
+      <div class="price-head">
+        <h3>Professional Website Package</h3>
+        <p class="tag">Everything you need for a premium online presence</p>
+        <div class="price-amount">PKR 15,000</div>
+        <p class="price-note">One-time fee · Flexible 50/50 payment via EasyPaisa / JazzCash</p>
+      </div>
+      <div class="price-body">
+        <ul class="price-features">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Professional responsive website</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>HTML5 / CSS3 / JavaScript</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Mobile responsive design</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>WhatsApp integration</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Email contact setup</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Social media links</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Gallery / promotional section</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>SEO setup</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Modern UI / UX design</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Free Netlify hosting</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>AI / TTS feature</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Basic order / contact functionality</li>
+        </ul>
+        <div class="price-split">
+          <div class="split-box"><span>50% Advance</span><b>PKR 7,500</b></div>
+          <div class="split-box"><span>50% After Completion</span><b>PKR 7,500</b></div>
+        </div>
+        <a href="#order" class="btn btn-primary btn-block">Order Now <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Work</span>
+      <h2>Our <span class="gt">Showcase</span></h2>
+      <p>A glimpse into the professional websites we build for our clients.</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <figure class="shot">
+        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t39.30808-6/742295103_122106775581372913_1277287206469256944_n.jpg?stp=dst-jpg_tt6&cstp=mx1024x1536&ctp=s1024x1536&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gzqYBfk_4KgQ7kNvwHrlKMA&_nc_oc=AdqdmQsl7xRvNVXUOGjg3V3GZfIX0cyLUUgPN4o3GWJ3QcbuxwaJhAntlT74B9uJejg&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=s9cqu1oX00YmDf2bsgVAvw&_nc_ss=7b2a8&oh=00_AQFbmNi8Z5JuXTniZS74TkI3JPgYD9XMqIbxF5gQUIRhpw&oe=6A7FF081" alt="Professional website design showcase by AI Build Lab360" loading="lazy" onerror="this.style.display='none'">
+        <figcaption class="shot-overlay">
+          <span class="k">Promo · Order Now</span>
+          <b>Professional Websites Starting at PKR 15,000</b>
+        </figcaption>
+      </figure>
+      <div class="promo-card">
+        <span class="k">Limited Time Offer</span>
+        <h3>Complete Business Website — PKR 15,000</h3>
+        <p>Responsive design, WhatsApp ordering, SEO, free Netlify hosting and AI features — all included in one simple package.</p>
+        <a href="#order" class="btn">Order Now <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO (plays on-site) -->
+<section class="section section-dark" id="video">
+  <div class="orb orb-1"></div>
+  <div class="container video-grid reveal">
+    <div class="video-copy">
+      <span class="live-dot"><i></i> Plays right here on our website</span>
+      <h2>Watch Our <span class="gt">Showcase Video</span></h2>
+      <p>See what we can build for your business in a quick Facebook reel — now playing directly on this page. No need to go anywhere else.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap">
+        <a href="https://www.facebook.com/reel/2532735770486040/" target="_blank" rel="noopener" class="btn btn-ghost"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg> Open on Facebook</a>
+        <a href="#order" class="btn btn-primary">Order Your Website</a>
+      </div>
+    </div>
+    <div class="reel-frame">
+      <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2532735770486040%2F&show_text=false&width=267&t=0" title="AI Build Lab360 showcase reel" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen="true" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- RATING -->
+<section class="section section-alt" id="rating">
+  <div class="container">
+    <div class="rating-card reveal">
+      <div class="rating-score">
+        <b>4.4 / 5</b>
+        <div class="stars" aria-label="Rated 4.4 out of 5 stars">★★★★★<span class="stars-fill" aria-hidden="true">★★★★★</span></div>
+        <span>Client Rating</span>
+      </div>
+      <div class="rating-copy">
+        <h3 style="margin-bottom:10px">Trusted by Clients for Quality Work</h3>
+        <p>Our clients appreciate the quality, responsiveness and affordability of our websites. Contact us on WhatsApp to discuss your project.</p>
+        <a href="https://wa.me/923194879958" target="_blank" rel="noopener" class="btn btn-wa"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Start a Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER FORM -->
+<section class="section" id="order">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Get Started</span>
+      <h2>Order Your <span class="gt">Website</span></h2>
+      <p>Fill out the form below and your order details will be sent directly to our WhatsApp.</p>
+    </div>
+    <form class="form-wrap reveal" id="orderForm" novalidate>
+      <div class="form-grid">
+        <div class="field"><label for="fullName">Full Name <em>*</em></label><input id="fullName" name="fullName" type="text" placeholder="Your full name" required></div>
+        <div class="field"><label for="business">Business / Brand Name <em>*</em></label><input id="business" name="business" type="text" placeholder="Company or brand" required></div>
+        <div class="field"><label for="whatsapp">WhatsApp Number <em>*</em></label><input id="whatsapp" name="whatsapp" type="tel" placeholder="03XX XXXXXXX" required></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="your@email.com"></div>
+        <div class="field"><label for="siteType">Website Type <em>*</em></label>
+          <select id="siteType" name="siteType" required>
+            <option value="">Select type…</option>
+            <option>Business Website</option><option>Landing Page</option><option>Portfolio</option>
+            <option>E-commerce</option><option>Restaurant</option><option>Doctor / Clinic</option>
+            <option>Personal Brand</option><option>Other</option>
+          </select>
+        </div>
+        <div class="field"><label for="contactMethod">Preferred Contact Method <em>*</em></label>
+          <select id="contactMethod" name="contactMethod" required>
+            <option value="">Select method…</option>
+            <option>WhatsApp</option><option>Email</option><option>Facebook</option><option>Phone Call</option>
+          </select>
+        </div>
+        <div class="field full"><label>Required Services</label>
+          <div class="checks">
+            <label class="check"><input type="checkbox" name="service" value="Website Development">Website Development</label>
+            <label class="check"><input type="checkbox" name="service" value="WhatsApp Ordering">WhatsApp Ordering</label>
+            <label class="check"><input type="checkbox" name="service" value="Email Setup">Email Setup</label>
+            <label class="check"><input type="checkbox" name="service" value="SEO Setup">SEO Setup</label>
+            <label class="check"><input type="checkbox" name="service" value="AI / TTS Feature">AI / TTS Feature</label>
+            <label class="check"><input type="checkbox" name="service" value="Maintenance">Maintenance</label>
+          </div>
+        </div>
+        <div class="field full"><label for="description">Project Description</label><textarea id="description" name="description" placeholder="Tell us about your requirements…"></textarea></div>
+      </div>
+      <p class="form-status" id="formStatus" role="status"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Your order details are ready. Redirecting you to WhatsApp…</p>
+      <div class="form-actions">
+        <button type="submit" class="btn btn-wa"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Send Order on WhatsApp</button>
+        <a href="https://wa.me/923194879958" target="_blank" rel="noopener" class="btn btn-outline">Chat Directly</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- PAYMENT -->
+<section class="section section-alt" id="payment">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Payment</span>
+      <h2>Simple &amp; Flexible <span class="gt">Payment</span></h2>
+      <p>Pay in two easy installments via EasyPaisa or JazzCash.</p>
+    </div>
+    <div class="pay-grid reveal">
+      <div class="pay-table-wrap">
+        <h3>Total Package Price</h3>
+        <p class="sub">Pay half when you order and the remaining half only after your website is complete.</p>
+        <table class="pay-table">
+          <tbody>
+            <tr><td>Package Price</td><td>PKR 15,000</td></tr>
+            <tr><td>50% Advance</td><td>PKR 7,500</td></tr>
+            <tr><td>50% After Completion</td><td>PKR 7,500</td></tr>
+            <tr><td>Total</td><td>PKR 15,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pay-side">
+        <div class="wallet-row">
+          <div class="wallet"><span class="icon-tile tile-emerald"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg></span><b>EasyPaisa</b><span>Payment available</span></div>
+          <div class="wallet"><span class="icon-tile tile-rose"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg></span><b>JazzCash</b><span>Payment available</span></div>
+        </div>
+        <p class="note"><strong>How to pay:</strong> Contact us on WhatsApp at <strong>03194879958</strong> to receive EasyPaisa or JazzCash account details and payment instructions. Never send money to unverified accounts.</p>
+        <div class="pay-cta">
+          <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
+          <div><b>0319 487 9958</b><span>Message us to get started or receive payment details.</span></div>
+          <a href="https://wa.me/923194879958" target="_blank" rel="noopener" class="btn btn-wa btn-sm">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Get in <span class="gt">Touch</span></h2>
+      <p>Ready to build your website? Reach out through any of the channels below.</p>
+    </div>
+    <div class="grid grid-4 reveal">
+      <div class="card contact-card"><span class="icon-tile tile-emerald"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></span><b>WhatsApp</b><p>03194879958</p><a href="https://wa.me/923194879958" target="_blank" rel="noopener" class="btn btn-wa btn-sm">Chat on WhatsApp</a></div>
+      <div class="card contact-card"><span class="icon-tile tile-amber"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><b>Email</b><p>adnan55amir44@gmail.com</p><a href="mailto:adnan55amir44@gmail.com" class="btn btn-outline btn-sm">Send Email</a></div>
+      <div class="card contact-card"><span class="icon-tile tile-blue"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg></span><b>Facebook</b><p>AI Build Lab360</p><a href="https://www.facebook.com/profile.php?id=61591187391667" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Visit Facebook</a></div>
+      <div class="card contact-card"><span class="icon-tile tile-rose"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><b>Location</b><p>Abu Hassan Isfahani Road, Scheme 33, Sector 13, Karachi, Pakistan</p><a href="https://www.google.com/maps/search/?api=1&query=Abu+Hassan+Isfahani+Road,+Scheme+33,+Sector+13,+Karachi,+Pakistan" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View Location</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-mark">
+            <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t39.30808-1/725271047_122093580465372913_9093205234959985172_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s200x200&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=-s_adzVoS44Q7kNvwGADPRg&_nc_oc=AdpfI9gUyoYf1Ywc0QH9pQ4US9TiUXwU-G4j91hX-Bj4e2Z_7c4ULrp0IVmT-FXZp2A&_nc_zt=24&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=QTuqyta4Z08wKLxsvMfSsg&_nc_ss=7b2a8&oh=00_AQEUNV0plHui8_hLku-p0TU8q6wIQO4mOLOAR9z5RCPmIg&oe=6A7FF010" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+            <span class="logo-fallback">AI</span>
+          </span>
+          AI Build Lab&nbsp;<span style="color:#7cb0ff">360</span>
+        </a>
+        <p>Professional website development company based in Karachi, Pakistan. Modern, responsive, affordable websites built with HTML5, CSS3, JavaScript and AI features.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#order">Order</a></li><li><a href="#contact">Contact</a></li></ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul><li><a href="#services">Website Development</a></li><li><a href="#services">Business Website</a></li><li><a href="#services">Landing Page</a></li><li><a href="#services">Portfolio Website</a></li><li><a href="#services">E-commerce</a></li><li><a href="#services">WhatsApp Website</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="https://wa.me/923194879958" target="_blank" rel="noopener">03194879958</a></li>
+          <li><a href="mailto:adnan55amir44@gmail.com">adnan55amir44@gmail.com</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61591187391667" target="_blank" rel="noopener">Facebook Page</a></li>
+          <li>Scheme 33, Sector 13, Karachi</li>
+          <li><strong style="color:#7cb0ff">From PKR 15,000</strong></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 <b>AI Build Lab360</b>. All Rights Reserved.</span>
+      <span>Built with passion in Karachi, Pakistan.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/923194879958" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
+  <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+</a>
+<button class="to-top" id="toTop" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
+
+<script>
+(function () {
+  'use strict';
+
+  /* Header + progress bar + back-to-top */
+  var header = document.getElementById('header');
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  function onScroll() {
+    var y = window.scrollY || 0;
+    header.classList.toggle('scrolled', y > 8);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+    toTop.classList.toggle('show', y > 600);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  /* Mobile menu */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('navMenu');
+  toggle.addEventListener('click', function () {
+    var open = document.body.classList.toggle('menu-open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  menu.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      document.body.classList.remove('menu-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* Scroll-spy */
+  var navLinks = menu.querySelectorAll('a[href^="#"]:not(.nav-cta)');
+  var spy = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      navLinks.forEach(function (l) {
+        l.classList.toggle('active', l.getAttribute('href') === '#' + entry.target.id);
+      });
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  document.querySelectorAll('main section[id]').forEach(function (s) { spy.observe(s); });
+
+  /* Reveal on scroll */
+  var revealer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) { entry.target.classList.add('in'); revealer.unobserve(entry.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function (el) { revealer.observe(el); });
+
+  /* Animated counters */
+  function animateCount(el) {
+    var target = parseFloat(el.dataset.target);
+    var dec = parseInt(el.dataset.decimals || '0', 10);
+    var prefix = el.dataset.prefix || '';
+    var suffix = el.dataset.suffix || '';
+    var dur = 1500, t0 = null;
+    function tick(t) {
+      if (t0 === null) t0 = t;
+      var p = Math.min((t - t0) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      var v = target * eased;
+      el.textContent = prefix + (dec ? v.toFixed(dec) : Math.round(v).toLocaleString('en-US')) + suffix;
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  var counterObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) { animateCount(entry.target); counterObs.unobserve(entry.target); }
+    });
+  }, { threshold: 0.6 });
+  document.querySelectorAll('.count').forEach(function (el) { counterObs.observe(el); });
+
+  /* Rotating audience text */
+  var rot = document.getElementById('rotator');
+  var words = ['Businesses', 'Doctors & Clinics', 'Restaurants', 'Startups', 'Freelancers', 'E-commerce Stores', 'Personal Brands'];
+  var wi = 0;
+  setInterval(function () {
+    rot.classList.add('swap');
+    setTimeout(function () {
+      wi = (wi + 1) % words.length;
+      rot.textContent = words[wi];
+      rot.classList.remove('swap');
+    }, 260);
+  }, 2400);
+
+  /* Order form -> WhatsApp */
+  var form = document.getElementById('orderForm');
+  var status = document.getElementById('formStatus');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    var val = function (id) { return document.getElementById(id).value.trim(); };
+    var services = Array.prototype.map.call(
+      form.querySelectorAll('input[name="service"]:checked'),
+      function (c) { return c.value; }
+    ).join(', ') || 'Not specified';
+    var message =
+      '*New Website Order — AI Build Lab360*\n\n' +
+      '*Name:* ' + val('fullName') + '\n' +
+      '*Business:* ' + val('business') + '\n' +
+      '*WhatsApp:* ' + val('whatsapp') + '\n' +
+      '*Email:* ' + (val('email') || 'N/A') + '\n' +
+      '*Website Type:* ' + val('siteType') + '\n' +
+      '*Preferred Contact:* ' + val('contactMethod') + '\n' +
+      '*Services:* ' + services + '\n' +
+      '*Description:* ' + (val('description') || '—');
+    status.classList.add('show');
+    setTimeout(function () {
+      window.open('https://wa.me/923194879958?text=' + encodeURIComponent(message), '_blank');
+    }, 900);
+  });
+})();
+</script>
+</body>
+</html>
